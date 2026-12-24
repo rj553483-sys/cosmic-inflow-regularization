@@ -9,7 +9,7 @@
 
 ## Scope & Status
 
-> **Archival placeholder.** This repository was created as a placeholder and contains no manuscript, solver, dataset, figure, or verification suite. It is **not** an active research repository and should not be cited as a source of results.
+> **Placeholder / Archival Repository.** This repository was created as a placeholder and contains no manuscript, solver, dataset, figure, or verification suite. It is **not** an active research repository and should not be cited as a source of results.
 
 No analysis has been published from this repository. If the "cosmic inflow regularization" topic is developed later, it should be initialized here with a manuscript source, solver code, pinned `requirements.txt`, tests, and a CI workflow before any result is claimed.
 
@@ -23,3 +23,7 @@ For the active, verified cosmology work, see:
 ## License
 
 MIT License. See [`LICENSE`](LICENSE).
+
+## Citation
+
+See [`CITATION.cff`](CITATION.cff) (ORCID `0009-0009-7084-6523`). No DOI has been minted.

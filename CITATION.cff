@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you refer to this repository, please cite it as below. It is an archival placeholder and contains no published results."
+authors:
+  - family-names: "Rasmussen"
+    given-names: "Jacob James"
+    orcid: "https://orcid.org/0009-0009-7084-6523"
+title: "Cosmic Inflow Regularization (archival placeholder)"
+version: "0.0.0"
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/rj553483-sys/cosmic-inflow-regularization"
